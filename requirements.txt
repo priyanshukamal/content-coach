@@ -1,0 +1,11 @@
+# ContentCoach — Python Requirements
+# Core (required)
+opencv-python>=4.8.0
+numpy>=1.24.0
+
+# Optional — improves audio/codec detection
+# moviepy>=1.0.3
+
+# Optional — AI-powered recommendations
+# google-generativeai>=0.3.0
+# requests>=2.28.0
