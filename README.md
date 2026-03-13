@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # ContentCoach v2.0
 
 **Video Analysis & Improvement Suite**
@@ -102,3 +103,7 @@ python main.py --cli my_video.mp4 --json
 | `utils/scorer.py` | — | Configurable weighted scoring |
 | `utils/reporter.py` | — | CLI output & file exports |
 | `ui/app.py` | — | Full GUI, dark theme |
+=======
+# ContentCOACH
+Analyze any video file in seconds. Get quality scores, detect scene cuts, identify visual issues, and receive improvement recommendations — all from a clean desktop interface
+>>>>>>> 70187897a131a06ccfc8b9e5de2822d8faad4ec6
