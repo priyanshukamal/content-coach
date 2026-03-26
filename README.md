@@ -172,18 +172,19 @@ sudo apt install python3-tk
 
 ---
 
-# 👨‍💻 Author
+# 👨‍💻 Authors
 
-**Priyanshu Kamal**
-BCA Student | Full Stack Developer
+| Name | Role |
+|------|------|
+| **Priyanshu Kamal** | Full Stack Developer |
+| **Raj Katihar** | Backend Developer |
+| **Rajveer Singh Negi** | AI/ML Engineer |
+| **Priya Kumari** | UI/UX Designer & Frontend Developer |
 
-Interested in:
-
-* Artificial Intelligence
-* Video Processing Tools
-* Full Stack Development
+**Team:** BCA Students | Passionate about AI, Video Processing, and Full Stack Development
 
 ---
+
 
 # ⭐ Support
 
