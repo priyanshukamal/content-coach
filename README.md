@@ -177,7 +177,7 @@ sudo apt install python3-tk
 | Name | Role |
 |------|------|
 | **Priyanshu Kamal** | Full Stack Developer |
-| **Raj Katihar** | Backend Developer |
+| **Raj Katiyar** | Backend Developer |
 | **Rajveer Singh Negi** | AI/ML Engineer |
 | **Priya Kumari** | UI/UX Designer & Frontend Developer |
 
